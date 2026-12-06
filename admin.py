@@ -11,7 +11,7 @@ from telegram.ext import (
 from telegram.constants import ParseMode
 
 BOT_TOKEN     = "8814894734:AAFPuzW6g_7NRF93DaiVjTIxDbcXvui3qoY"
-GITHUB_TOKEN  = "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"
+GITHUB_TOKEN  = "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"
 GITHUB_OWNER  = "nimaasadi16xx"
 GITHUB_REPO   = "Device-acticition-key"
 GITHUB_BRANCH = "main"
